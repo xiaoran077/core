@@ -2,15 +2,15 @@
 
 
 ◆◆◆　https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/iptv.txt
-2026-12-06 18:39:10,http://kakaxi.indevs.in/LOGO/Disclaimer.mp4
-淘,http://221.220.132.15:8012/rtp/239.3.1.249:8001
-淘,http://111.196.134.194:20000/rtp/239.3.1.249:8001
-睛彩广场舞,http://221.220.132.15:8012/rtp/239.3.1.128:8001
-睛彩广场舞,http://111.196.134.194:20000/rtp/239.3.1.128:8001
-华数,http://221.220.132.15:8012/rtp/239.3.1.236:2000
-华数,http://111.196.134.194:20000/rtp/239.3.1.236:2000
-华数动作影院,http://221.220.132.15:8012/rtp/239.3.1.92:4120
-华数动作影院,http://111.196.134.194:20000/rtp/239.3.1.92:4120
+2026-12-07 05:59:31,http://kakaxi.indevs.in/LOGO/Disclaimer.mp4
+淘,http://114.254.36.150:8888/rtp/239.3.1.249:8001
+淘,http://123.118.59.22:8686/rtp/239.3.1.249:8001
+睛彩广场舞,http://114.254.36.150:8888/rtp/239.3.1.128:8001
+睛彩广场舞,http://123.118.59.22:8686/rtp/239.3.1.128:8001
+华数,http://114.254.36.150:8888/rtp/239.3.1.236:2000
+华数,http://123.118.59.22:8686/rtp/239.3.1.236:2000
+华数动作影院,http://114.254.36.150:8888/rtp/239.3.1.92:4120
+华数动作影院,http://123.118.59.22:8686/rtp/239.3.1.92:4120
 
 
 ◆◆◆　https://freetv.fun/test_channels_original_new.txt
@@ -760,6 +760,8 @@ STARSHINE刹那,http://zzy789.xyz/douyu1.php?id=9191006
 武乡融媒体,http://uzoiczhh.live.sxmty.com/live/hls/0d41f1480c4042d49927858f01fde707/53130407737b417b9a6259b57246bae3.m3u8
 达茂综合,http://pili-live-hls-nmgapp12019.nmgcyy.com.cn/nmgapp12019/live174278125035550.m3u8
 元宝山电视,http://l2yx82zv.live2.danghongyun.com/live/hls/8be0890a1b0c4d7aaf80b51ea8646682/5a8988f5ecc64986a19aa9b6b3a052a6.m3u8
+准格尔旗综合,http://pili-live-hls-nmgapp12019.nmgcyy.com.cn/nmgapp12019/live173640226096016.m3u8
+乌海都市生活,http://live.wuhainews.org.cn/dssh/sd/live.m3u8
 奎屯汉语综合,http://218.84.12.186:8001/hls/main/playlist.m3u8
 玛纳斯综合,http://218.84.127.245:1026/hls/main1/playlist.m3u8
 辽宁公共,http://dassby.qqff.top:99/live/辽宁公共/index.m3u8
@@ -1179,16 +1181,16 @@ Astr剧集,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 
 
 ◆◆◆　https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
-新闻,http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=02eaf88c1b8c36ad02582c87056be7fb&wsTime=1796605436
-都市,http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=84b30a18c4b23eae9a2f6d68bcf1c15d&wsTime=1796605436
-民生,http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=4a03f892b4f30551077f8530e53c70a6&wsTime=1796605436
-法治,http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=355bf66af116fade48d220c91ceddd14&wsTime=1796605436
-公共,http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=ab360313b66e8bcb704495304482abfa&wsTime=1796605436
-河南乡村,http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=4392622882c78702cd3cdc957d1866f3&wsTime=1796605436
-电视剧,http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=1d037c12c83737a552936ae3010f9fd4&wsTime=1796605436
-武术,https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=0b0b8cc9e3f6f434345f483e504bbb9d&wsTime=1796605436
-国学,http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=3287cee73cc29afe7c0c203bbb7b3d71&wsTime=1796605436
-欢腾购物,http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=85ce66b20b6a88821853a8aaf5080abe&wsTime=1796605436
+新闻,http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=12973c7bad293e66178a930139a52992&wsTime=1796609044
+都市,http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=d7af2addfe3c8fc486bb5c29082b9cb8&wsTime=1796609044
+民生,http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=8127e44ad82f8921f296e4128e879dfd&wsTime=1796609044
+法治,http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=95fe948f508fdaf57e432fd86ad06d4e&wsTime=1796609044
+公共,http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=619e4b147172e7f8aa5273d8f3e76bee&wsTime=1796609044
+河南乡村,http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=af8a9ffc8c8a129b009d98e1b14a7b67&wsTime=1796609044
+电视剧,http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=9afbe6f5da8088f42c39ace99dc6b992&wsTime=1796609044
+武术,https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=48cfb4457b19fdbb2916d12a0ff60d09&wsTime=1796609044
+国学,http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=4e4b22c28d2de3244b662431c75544c2&wsTime=1796609044
+欢腾购物,http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=cac98bffb933d6296df5051d410aedee&wsTime=1796609044
 北京卫视超,http://120.211.62.180:8000/hls/35/index.m3u8
 福建海峡卫视,http://175.24.134.198:1234/849119120
 福建海峡卫视,http://r.jdshipin.com/WtYt3
@@ -1233,10 +1235,12 @@ Astr剧集,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 斗鱼音乐MV,https://mursor.ottiptv.cc/douyu/3870925
 奇光主播e,https://mursor.ottiptv.cc/douyu/11849873
 小毅主播q,https://mursor.ottiptv.cc/douyu/6906628
+阿七点歌,https://mursor.ottiptv.cc/douyu/3186217
 冰冰影厅✔原,https://mursor.ottiptv.cc/douyu/74374
 贝贝影院,https://mursor.ottiptv.cc/douyu/431460
 橙记港剧✔原,https://mursor.ottiptv.cc/douyu/4549169
 华语影视✔原,https://mursor.ottiptv.cc/douyu/3928
+女神金,https://mursor.ottiptv.cc/douyu/747764
 热门港剧✔原,https://mursor.ottiptv.cc/douyu/5522351
 特辑电影,https://mursor.ottiptv.cc/douyu/3637778
 星爷房✔原,https://mursor.ottiptv.cc/douyu/122402
@@ -1298,6 +1302,8 @@ DJ舞曲[刷新就是新内容],http://xjj1.716888.xyz/fenlei/djxjj/dj1.php
 祁门综合,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
 六安公共,http://ls.qingting.fm/live/1794199.m3u8
 内蒙农牧,http://play1-qk.nmtv.cn:80/live/1686561299036179.m3u8
+内蒙古少儿,http://play1-qk.nmtv.cn/live/1686560464515368.m3u8
+内蒙古文体娱乐,http://play1-qk.nmtv.cn/live/1686561195713372.m3u8
 内蒙古蒙语文化,http://play1-qk.nmtv.cn/live/1686561065304370.m3u8
 通海电视,https://zb-live.ynurl.com/tonghai/3bfe3a9e-48e6-4c1e-8770-1df66447cc6c.m3u8
 黑龙江新闻,https://ls.qingting.fm/live/4974/64k.m3u8
@@ -1547,7 +1553,6 @@ NewTV睛彩篮球,http://173.208.212.130:8181/720p/jclq.m3u8
 NewTV睛彩篮球,http://sagrad.org:8181/3m1080p/jclq.m3u8
 NewTV睛彩篮球,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jclq
 NewTV睛彩篮球,http://38.75.136.137:98/gslb/dsdqpub/jclq.m3u8?auth=testpub
-NewTV睛彩篮球,http://114.254.36.150:8888/rtp/239.3.1.126:8001
 NewTV睛彩篮球,http://198.204.228.26/live/jclq.m3u8
 NewTV睛彩篮球,http://38.75.136.137:98/gslb/dsdqbv/jclq.m3u8?auth=test20251009
 NewTV睛彩篮球,http://192.187.124.34:81/live/jclq.m3u8
@@ -1632,6 +1637,7 @@ NewTV精品剧场,http://38.75.136.137:98/gslb/dsdqbv/hsjpjc.m3u8?auth=test20251
 和美乡途轮播,http://8.137.121.66:20241/713591450
 和美乡途轮播,http://82.157.146.229:8900/play/713591450
 和美乡途轮播,http://47.103.64.145:8014/713591450
+内蒙古文体娱乐,http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
 屿风体育,http://1.14.124.206:35455/douyu/10329889
 屿风体育,http://43.136.68.106:35455/douyu/10329889
 拳击大王,http://1.14.124.206:35455/douyu/9385340
@@ -1998,9 +2004,23 @@ SiTV乐游,http://192.151.150.154/live/qjshd.m3u8
 巴音郭楞州教育,https://tvout.loulannews.com/bztv/4.m3u8?auth_key=1776679213-0-0-555047a122363c702a7fadbe494fdb0a
 巴音郭楞州维吾尔语,https://tvout.loulannews.com/bztv/3.m3u8?auth_key=1776679198-0-0-20cb76ede5873f9cc8164f6dc7ae1817
 巴音郭楞州蒙语,https://tvout.loulannews.com/bztv/2.m3u8?auth_key=1776679180-0-0-dd777b72a7ed5965e073fb59db4d40fb
+乌兰察布新闻综合,http://play1-qk.nmtv.cn/live/1735546836103043.m3u8
+乌海新闻综合,http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
 伊金霍洛旗电视,http://123.207.224.130:123/neimeng/yijin.php
+兴安新闻综合,http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
+内蒙古农牧,http://play1-qk.nmtv.cn/live/1769652168071023.m3u8
+内蒙古少儿,http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
+内蒙古新闻综合,http://play1-qk.nmtv.cn/live/1769652054950003.m3u8
+内蒙古经济生活,http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
+包头新闻综合,http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
+呼伦贝尔新闻综合,http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
+呼和浩特新闻综合,http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
+巴彦淖尔新闻综合,http://play1-qk.nmtv.cn/live/1735546423467029.m3u8
+赤峰新闻综合,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+通辽新闻综合,http://play1-qk.nmtv.cn/live/1735546745882037.m3u8
 鄂尔多斯新闻综合,http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
 锡林郭勒盟一套,http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
+阿拉善新闻综合,http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
 喜剧影院,http://74.91.26.218:82/live/vlxjyy.m3u8
 黄百鸣,http://74.91.26.218:82/live/vlhbm.m3u8
 博斯高球1,http://74.91.26.218:82/live/bsgq1.m3u8
