@@ -1,19 +1,19 @@
 # 完整检测统计日志
-# 生成时间: 20261221 11:02:51
-===== 检测开始: 20261221 08:21:12 =====
+# 生成时间: 20261228 11:55:29
+===== 检测开始: 20261228 09:17:26 =====
 处理远程URL: https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/full.txt
-远程订阅统计: 12467,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/full.txt
+远程订阅统计: 11283,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/full.txt
 处理远程URL: https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/result.txt
-远程订阅统计: 2875,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/result.txt
+远程订阅统计: 2895,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/result.txt
 脚本目录: /home/runner/work/core/core/assets/livesource/blacklist
-本地black文件行数: 71468
-初始总行数（远程+本地）: 86810
-分解#后行数: 86881
-去$后行数: 86881
-去重后行数: 83894
+本地black文件行数: 73669
+初始总行数（远程+本地）: 87847
+分解#后行数: 87913
+去$后行数: 87913
+去重后行数: 84821
 并发线程数: 30
-检测结果: 成功10222条, 失败73669条
+检测结果: 成功9380条, 失败75438条
 结果文件保存: /home/runner/work/core/core/assets/livesource/blacklist/whitelist_auto.txt, /home/runner/work/core/core/assets/livesource/blacklist/whitelist_auto_tv.txt, /home/runner/work/core/core/assets/livesource/blacklist/blacklist_auto.txt
-历史记录保存: /home/runner/work/core/core/assets/livesource/blacklist/history/blacklist/20261221_11_02_51_whitelist_auto.txt, /home/runner/work/core/core/assets/livesource/blacklist/history/blacklist/20261221_11_02_51_blacklist_auto.txt
-执行时间: 161分38秒 (开始: 20261221_08_21_12, 结束: 20261221_11_02_51)
-故障主机统计保存: /home/runner/work/core/core/assets/livesource/blacklist/blackhost/20261221_11_02_51_blackhost_count.txt
+历史记录保存: /home/runner/work/core/core/assets/livesource/blacklist/history/blacklist/20261228_11_55_29_whitelist_auto.txt, /home/runner/work/core/core/assets/livesource/blacklist/history/blacklist/20261228_11_55_29_blacklist_auto.txt
+执行时间: 158分2秒 (开始: 20261228_09_17_26, 结束: 20261228_11_55_29)
+故障主机统计保存: /home/runner/work/core/core/assets/livesource/blacklist/blackhost/20261228_11_55_29_blackhost_count.txt
